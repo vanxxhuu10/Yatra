@@ -1,0 +1,146 @@
+.fare-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(15, 23, 42, 0.6);
+  backdrop-filter: blur(4px);
+  z-index: 200;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+
+.fare-modal {
+  background-color: var(--bg-surface);
+  border-radius: var(--radius-xl);
+  width: 100%;
+  max-width: 440px;
+  box-shadow: var(--shadow-lg);
+  overflow: hidden;
+}
+
+.fare-modal__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 20px;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.fare-modal__title-group {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.fare-modal__title {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--navy-900);
+}
+
+.fare-modal__close-btn {
+  color: var(--navy-600);
+  padding: 4px;
+}
+
+.fare-modal__content {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.fare-modal__banner {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  background-color: var(--primary-50);
+  color: var(--primary-900);
+  font-size: 12px;
+  padding: 10px 12px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--primary-200);
+}
+
+.fare-modal__route-summary {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.fare-modal__label {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--navy-600);
+  text-transform: uppercase;
+}
+
+.fare-modal__val {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--navy-900);
+}
+
+.fare-modal__list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 12px 0;
+  border-top: 1px solid var(--border-light);
+  border-bottom: 1px solid var(--border-light);
+}
+
+.fare-modal__row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 13px;
+  color: var(--navy-700);
+}
+
+.fare-modal__amount {
+  font-weight: 600;
+  color: var(--navy-900);
+}
+
+.fare-modal__total-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 16px;
+  font-weight: 800;
+  color: var(--navy-900);
+  padding-top: 4px;
+}
+
+.fare-modal__total-amount {
+  font-size: 22px;
+  color: var(--primary-600);
+}
+
+.fare-modal__comparison {
+  background-color: var(--color-success-bg);
+  border: 1px solid rgba(16, 185, 129, 0.2);
+  padding: 10px 12px;
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 12px;
+  color: var(--navy-800);
+}
+
+.fare-modal__savings {
+  font-weight: 800;
+  color: var(--color-success);
+}
+
+.fare-modal__footer {
+  padding: 16px 20px;
+  background-color: var(--navy-50);
+  border-top: 1px solid var(--border-light);
+}

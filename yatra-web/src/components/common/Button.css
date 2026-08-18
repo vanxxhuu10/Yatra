@@ -1,0 +1,83 @@
+.yatra-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border-radius: var(--radius-full);
+  font-weight: 600;
+  transition: all var(--transition-fast);
+  white-space: nowrap;
+  outline: none;
+  border: 1px solid transparent;
+}
+
+.yatra-btn:active {
+  transform: scale(0.98);
+}
+
+.yatra-btn--full {
+  width: 100%;
+}
+
+/* Sizes */
+.yatra-btn--sm {
+  padding: 8px 14px;
+  font-size: 13px;
+}
+
+.yatra-btn--md {
+  padding: 12px 20px;
+  font-size: 14px;
+}
+
+.yatra-btn--lg {
+  padding: 15px 26px;
+  font-size: 16px;
+}
+
+/* Variants */
+.yatra-btn--primary {
+  background: linear-gradient(135deg, var(--primary-500) 0%, var(--primary-600) 100%);
+  color: #ffffff;
+  box-shadow: var(--shadow-primary);
+}
+.yatra-btn--primary:hover {
+  background: linear-gradient(135deg, var(--primary-400) 0%, var(--primary-500) 100%);
+}
+
+.yatra-btn--secondary {
+  background-color: var(--navy-800);
+  color: #ffffff;
+}
+.yatra-btn--secondary:hover {
+  background-color: var(--navy-900);
+}
+
+.yatra-btn--amber {
+  background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+  color: #ffffff;
+  box-shadow: 0 6px 16px rgba(245, 158, 11, 0.3);
+}
+
+.yatra-btn--outline {
+  border-color: var(--border-light);
+  background-color: transparent;
+  color: var(--navy-800);
+}
+.yatra-btn--outline:hover {
+  background-color: var(--navy-50);
+  border-color: var(--navy-400);
+}
+
+.yatra-btn--ghost {
+  background: transparent;
+  color: var(--navy-700);
+}
+.yatra-btn--ghost:hover {
+  background-color: rgba(15, 23, 42, 0.04);
+}
+
+.yatra-btn__icon {
+  display: flex;
+  align-items: center;
+}

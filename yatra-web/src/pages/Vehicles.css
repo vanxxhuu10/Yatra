@@ -1,0 +1,139 @@
+.vehicles-page {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.vehicles-page__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.vehicles-page__title {
+  font-size: 20px;
+  font-weight: 800;
+  color: var(--navy-900);
+}
+
+.vehicles-page__subtitle {
+  font-size: 12px;
+  color: var(--navy-600);
+}
+
+.vehicles-page__list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.vehicle-card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.vehicle-card__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.vehicle-card__type-badge {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--navy-800);
+}
+
+.vehicle-card__body {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.vehicle-card__model {
+  font-size: 16px;
+  font-weight: 800;
+  color: var(--navy-900);
+}
+
+.vehicle-card__reg {
+  font-size: 13px;
+  color: var(--navy-600);
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.vehicle-card__meta {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-top: 6px;
+  font-size: 12px;
+  color: var(--navy-700);
+}
+
+.vehicles-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(15, 23, 42, 0.6);
+  z-index: 200;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+
+.vehicles-modal {
+  background-color: var(--bg-surface);
+  border-radius: var(--radius-xl);
+  padding: 20px;
+  width: 100%;
+  max-width: 400px;
+}
+
+.vehicles-modal__title {
+  font-size: 18px;
+  font-weight: 800;
+  margin-bottom: 14px;
+}
+
+.vehicles-modal__form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.vehicles-modal__field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.vehicles-modal__field label {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--navy-700);
+}
+
+.vehicles-modal__field input, .vehicles-modal__field select {
+  padding: 10px 12px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-light);
+  font-size: 13px;
+  outline: none;
+}
+
+.vehicles-modal__actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 10px;
+}

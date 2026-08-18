@@ -1,0 +1,113 @@
+.intent-widget {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.95), rgba(254, 243, 199, 0.4));
+  border: 1.5px solid rgba(245, 158, 11, 0.3);
+  box-shadow: 0 8px 24px -6px rgba(245, 158, 11, 0.15);
+  margin-bottom: 20px;
+}
+
+.intent-widget__badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  background-color: var(--amber-100);
+  color: #b45309;
+  font-size: 10px;
+  font-weight: 800;
+  padding: 3px 8px;
+  border-radius: var(--radius-full);
+  margin-bottom: 6px;
+  letter-spacing: 0.5px;
+}
+
+.intent-widget__title {
+  font-size: 16px;
+  font-weight: 800;
+  color: var(--navy-900);
+  margin-bottom: 4px;
+}
+
+.intent-widget__subtitle {
+  font-size: 12px;
+  color: var(--navy-600);
+  line-height: 1.4;
+  margin-bottom: 14px;
+}
+
+.intent-widget__form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.intent-widget__inputs {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.intent-widget__field {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-light);
+  padding: 10px 14px;
+  border-radius: var(--radius-md);
+}
+.intent-widget__field:focus-within {
+  border-color: var(--amber-500);
+  box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.15);
+}
+
+.intent-widget__input {
+  border: none;
+  outline: none;
+  background: transparent;
+  width: 100%;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--navy-900);
+}
+
+.intent-widget__flex-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.intent-widget__field--time {
+  flex: 1;
+}
+
+.intent-widget__flexibility-selector {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.intent-widget__flex-label {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--navy-600);
+}
+
+.intent-widget__flex-chip {
+  padding: 6px 10px;
+  border-radius: var(--radius-full);
+  font-size: 11px;
+  font-weight: 700;
+  background-color: var(--navy-100);
+  color: var(--navy-700);
+  border: 1px solid transparent;
+  transition: all var(--transition-fast);
+}
+
+.intent-widget__flex-chip--active {
+  background-color: var(--amber-500);
+  color: #ffffff;
+  box-shadow: 0 2px 6px rgba(245, 158, 11, 0.4);
+}
+
+.intent-widget__submit {
+  margin-top: 4px;
+}

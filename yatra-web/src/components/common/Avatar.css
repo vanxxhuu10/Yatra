@@ -1,0 +1,70 @@
+.yatra-avatar-wrapper {
+  position: relative;
+  display: inline-block;
+}
+
+.yatra-avatar__img, .yatra-avatar__fallback {
+  border-radius: var(--radius-full);
+  object-fit: cover;
+  border: 2px solid var(--bg-surface);
+  box-shadow: var(--shadow-sm);
+}
+
+.yatra-avatar__fallback {
+  background: linear-gradient(135deg, var(--primary-600), var(--navy-800));
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+}
+
+.yatra-avatar-wrapper--sm .yatra-avatar__img,
+.yatra-avatar-wrapper--sm .yatra-avatar__fallback {
+  width: 36px;
+  height: 36px;
+  font-size: 13px;
+}
+
+.yatra-avatar-wrapper--md .yatra-avatar__img,
+.yatra-avatar-wrapper--md .yatra-avatar__fallback {
+  width: 48px;
+  height: 48px;
+  font-size: 15px;
+}
+
+.yatra-avatar-wrapper--lg .yatra-avatar__img,
+.yatra-avatar-wrapper--lg .yatra-avatar__fallback {
+  width: 64px;
+  height: 64px;
+  font-size: 18px;
+}
+
+.yatra-avatar__verified-badge {
+  position: absolute;
+  bottom: -2px;
+  right: -2px;
+  background-color: #ffffff;
+  color: var(--color-success);
+  border-radius: var(--radius-full);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.yatra-avatar__rating-pill {
+  position: absolute;
+  bottom: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: var(--navy-900);
+  color: #ffffff;
+  font-size: 10px;
+  font-weight: 700;
+  padding: 2px 6px;
+  border-radius: var(--radius-full);
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  box-shadow: var(--shadow-sm);
+}

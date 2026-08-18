@@ -1,0 +1,45 @@
+.yatra-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 10px;
+  border-radius: var(--radius-full);
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.yatra-badge__icon {
+  display: flex;
+  align-items: center;
+  font-size: 11px;
+}
+
+.yatra-badge--flexible {
+  background-color: var(--color-flexible-bg);
+  color: var(--color-flexible);
+  border: 1px solid rgba(139, 92, 246, 0.2);
+}
+
+.yatra-badge--reserved {
+  background-color: var(--color-reserved-bg);
+  color: var(--color-reserved);
+  border: 1px solid rgba(2, 132, 199, 0.2);
+}
+
+.yatra-badge--verified {
+  background-color: var(--color-success-bg);
+  color: var(--color-success);
+  border: 1px solid rgba(16, 185, 129, 0.2);
+}
+
+.yatra-badge--match {
+  background-color: var(--amber-100);
+  color: #b45309;
+  border: 1px solid rgba(245, 158, 11, 0.3);
+}
+
+.yatra-badge--neutral {
+  background-color: var(--navy-100);
+  color: var(--navy-700);
+}

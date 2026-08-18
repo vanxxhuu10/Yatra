@@ -1,0 +1,57 @@
+.yatra-bottom-nav {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background-color: var(--bg-glass);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-top: 1px solid var(--border-light);
+  z-index: 99;
+  padding: 6px 12px 10px 12px;
+}
+
+.yatra-bottom-nav__container {
+  max-width: 600px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+
+.yatra-bottom-nav__item {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+  padding: 6px 12px;
+  color: var(--navy-600);
+  transition: color var(--transition-fast);
+}
+
+.yatra-bottom-nav__item--active {
+  color: var(--primary-600);
+}
+
+.yatra-bottom-nav__icon {
+  transition: transform var(--transition-fast);
+}
+
+.yatra-bottom-nav__item--active .yatra-bottom-nav__icon {
+  transform: translateY(-2px);
+}
+
+.yatra-bottom-nav__label {
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.yatra-bottom-nav__active-indicator {
+  position: absolute;
+  top: 0;
+  width: 16px;
+  height: 3px;
+  background-color: var(--primary-600);
+  border-radius: var(--radius-full);
+}
